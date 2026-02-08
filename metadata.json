@@ -1,0 +1,5 @@
+{
+  "name": "Gestor de Inventário Profissional",
+  "description": "Sistema robusto de registro de inventário físico com cadastro de produtos, controle de unidades, consolidação automática e exportação para Excel.",
+  "requestFramePermissions": []
+}
